@@ -33,6 +33,7 @@ I started coding as a kid and still build outside of work. Lately I’ve focused
 
 ### Productivity, Utilities & Apple Watch
 
+- **[Smart Timer](https://github.com/armandli/smart-timer)** — an interval timer for iPhone, iPad, and Apple Watch that turns spoken or typed routines into timed sequences. Built in collaboration with [Armand Li](https://github.com/armandli). [Download on the App Store](https://itunes.apple.com/WebObjects/MZStore.woa/wa/viewSoftware?id=6843875292)
 - **[NetCurb](https://apps.apple.com/app/netcurb-data-usage-monitor/id6809676360)**: native macOS data usage monitor for controlling which apps can use a tethered connection, setting per-app limits, and tracking usage across network profiles.
 - **[PantryIQ: Smart Food](https://apps.apple.com/us/app/pantryiq-smart-food/id6763966068)**: offline-first kitchen inventory with barcode scanning, expiry tracking, on-device recipe matching, and focused shopping plans.
 - **[Sheet Watch](https://apps.apple.com/ca/app/sheet-watch/id6782436904)**: native iPhone and Apple Watch app for showing one Google Sheets cell in the watch app and watch face complications.
