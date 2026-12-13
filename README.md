@@ -8,6 +8,7 @@ I started coding as a kid and still build outside of work. Lately I’ve focused
 
 ### Games
 
+- **[Capybara at Large](https://apps.apple.com/us/app/capybara-at-large/id6846610571)**: a playful adventure for iPhone and iPad about exploring a Japanese hot spring village as a capybara, pulling pranks, and unlocking a private bath.
 - **[Formuladle](https://www.vincentchu.com/formuladle.html)** — an offline puzzle game for iPhone and iPad where you use tile clues to uncover a hidden nine-character equation. Built in collaboration with [Armand Li](https://github.com/armandli). [Download on the App Store](https://apps.apple.com/us/app/formuladle/id6840629183)
 - **[Fins & Flow: 3D Aquarium](https://apps.apple.com/ca/app/fins-flow-3d-aquarium/id6840806114)** — a real-time aquarium sim for iPhone and iPad where you design freshwater tanks and saltwater reefs, feed fish by hand, and care for their habitat.
 - **[Winnie at Large](https://apps.apple.com/app/id6833679039)**: a cosy puzzle adventure for iPhone and iPad about exploring an Australian beach town as a curious wombat, foraging for snacks, and making a burrow your own.
